@@ -1,0 +1,13 @@
+setuptools
+wheel
+pyarrow
+fastparquet
+pyspark==3.3.0
+delta-spark==2.1.0
+psycopg2
+sqlalchemy
+python-dotenv
+jupyter
+flask
+python-dotenv
+databricks-cli
